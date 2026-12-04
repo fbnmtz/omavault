@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "omavault",
+  "name": "OmaVault",
+  "version": "0.1.0",
+  "author": "fbnmtz",
+  "license": "MIT",
+  "description": "Manage local eCryptfs encrypted folders with optional KeePassXC recovery.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {"barWidget": "BarWidget.qml"},
+  "barWidget": {
+    "displayName": "OmaVault",
+    "description": "Manage encrypted folders",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false,
+    "defaults": {},
+    "schema": []
+  }
+}
